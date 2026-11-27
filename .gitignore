@@ -1,0 +1,7 @@
+dist/
+build/
+__pycache__/
+DraveBezorger-data/
+*.log
+*.spec
+*.bak
